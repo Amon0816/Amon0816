@@ -69,6 +69,6 @@ Außerdem betreibe ich eigenes Webhosting für meine Projekte wie z.b meine Clou
 
 ### Sonstiges
 
-Mein Coding Partner: [LK_Legends](https://www.github.com/lklegends)
+Mein Coding Partner: [Lukas](https://www.github.com/Lukas091128)
 
 
